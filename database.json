@@ -1,0 +1,23 @@
+{
+  "users": {},
+  "analytics": {
+    "commands": 0,
+    "messages": 0
+  },
+  "roles": {
+    "owners": [
+      "2349021540840",
+      "2347044625110"
+    ],
+    "admins": []
+  },
+  "settings": {
+    "privateMode": true,
+    "antiLink": false,
+    "antiSpam": false
+  },
+  "warnings": {},
+  "spam": {},
+  "groups": {},
+  "media": []
+}
